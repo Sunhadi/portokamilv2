@@ -481,11 +481,6 @@ export default function Home() {
 
                   <div className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-wider text-neutral-400">
                     <span>PRJ — {projectNumber}</span>
-                    {p.on_cv && (
-                      <span className="border border-neutral-200 px-1.5 py-0.5 text-[10px] text-neutral-500 dark:border-neutral-700 dark:text-neutral-400">
-                        CV
-                      </span>
-                    )}
                   </div>
 
                   <h3 className="mt-2.5 break-words font-display text-lg font-bold leading-snug text-neutral-950 sm:text-xl dark:text-white">
