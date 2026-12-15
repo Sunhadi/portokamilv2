@@ -273,12 +273,6 @@ export default function Home() {
                 {t.certifications}
               </a>
             )}
-            <Link
-              to="/cv"
-              className="font-semibold text-neutral-900 underline-offset-4 hover:underline dark:text-neutral-100"
-            >
-              CV ↗
-            </Link>
           </div>
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
