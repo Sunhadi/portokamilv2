@@ -251,30 +251,6 @@ export default function Home() {
             {profile?.name ?? t.yourName}
           </Link>
 
-          {/* Menu lompat cepat di layar menengah ke atas */}
-          <div className="hidden items-center gap-5 font-mono text-[11px] uppercase tracking-wider text-neutral-500 md:flex dark:text-neutral-400">
-            {skills.length > 0 && (
-              <a href="#skills" className="transition-colors hover:text-neutral-950 dark:hover:text-white">
-                {t.skills}
-              </a>
-            )}
-            {projects.length > 0 && (
-              <a href="#projects" className="transition-colors hover:text-neutral-950 dark:hover:text-white">
-                {t.projects}
-              </a>
-            )}
-            {experiences.length > 0 && (
-              <a href="#experience" className="transition-colors hover:text-neutral-950 dark:hover:text-white">
-                {t.experience}
-              </a>
-            )}
-            {certifications.length > 0 && (
-              <a href="#certifications" className="transition-colors hover:text-neutral-950 dark:hover:text-white">
-                {t.certifications}
-              </a>
-            )}
-          </div>
-
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
             <div className="flex h-8 divide-x divide-neutral-200 border border-neutral-200 dark:divide-neutral-700 dark:border-neutral-700 sm:h-9">
               {(['id', 'en', 'ja'] as Lang[]).map((code) => (
