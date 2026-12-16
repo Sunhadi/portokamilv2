@@ -31,7 +31,7 @@ const translations: Record<Lang, Record<string, string>> = {
     contactLabel: 'Kontak',
     socialsLabel: 'Sosial',
     workTogether: 'Mari bekerja sama',
-    copyEmail: 'Salin Email',
+    sendEmail: 'Kirim Email',
     copied: 'Tersalin ✓',
   },
   en: {
@@ -59,7 +59,7 @@ const translations: Record<Lang, Record<string, string>> = {
     contactLabel: 'Contact',
     socialsLabel: 'Social',
     workTogether: "Let's work together",
-    copyEmail: 'Copy Email',
+    sendEmail: 'Send Email',
     copied: 'Copied ✓',
   },
   ja: {
@@ -87,7 +87,7 @@ const translations: Record<Lang, Record<string, string>> = {
     contactLabel: '連絡先',
     socialsLabel: 'ソーシャル',
     workTogether: '一緒につくりましょう',
-    copyEmail: 'メールをコピー',
+    sendEmail: 'メールを送る',
     copied: 'コピー完了 ✓',
   },
 }
@@ -648,13 +648,14 @@ export default function Home() {
               >
                 {profile.email}
               </a>
-              <button
-                type="button"
-                onClick={handleCopyEmail}
+              <a
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="shrink-0 cursor-pointer border border-neutral-700 px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-neutral-200 transition-colors hover:border-white hover:bg-white hover:text-neutral-950"
               >
-                {copied ? t.copied : t.copyEmail}
-              </button>
+                {t.sendEmail}
+              </a>
             </div>
           ) : (
             <p className="mt-4 break-words font-display text-2xl font-bold leading-tight tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
