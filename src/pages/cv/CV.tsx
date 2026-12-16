@@ -730,7 +730,6 @@ export default function CV() {
                       <div className="cv-keep-together space-y-1">
                          <div className="flex min-w-0 flex-wrap items-baseline justify-between gap-x-3 gap-y-1 font-mono text-xs font-bold text-neutral-700 dark:text-neutral-300">
                            <span className="min-w-0 break-words">{job.title}</span>
-                          <span className="font-normal text-neutral-400 dark:text-neutral-500">({job.period})</span>
                         </div>
                         {job.desc && (
                            <p className="break-words font-sans text-sm font-light leading-relaxed text-justify text-neutral-500 dark:text-neutral-400">
