@@ -636,7 +636,7 @@ export default function CV() {
               </div>
 
               {/* Kontak kanan */}
-              <div className="w-full min-w-0 space-y-2.5 border border-neutral-100 bg-neutral-50 p-3 font-mono text-xs text-neutral-500 sm:p-4 lg:w-auto lg:shrink-0 lg:border-0 lg:border-l lg:border-neutral-200 lg:bg-transparent lg:py-1 lg:pl-8 lg:pr-0 dark:border-neutral-800 dark:bg-neutral-800/40 dark:text-neutral-400 lg:dark:border-neutral-700 lg:dark:bg-transparent">
+              <div className="w-full min-w-0 space-y-2 border border-neutral-100 bg-neutral-50 p-3 font-mono text-xs text-neutral-500 sm:p-4 lg:w-auto lg:shrink-0 lg:border-0 lg:border-l lg:border-neutral-200 lg:bg-transparent lg:py-1 lg:pl-8 lg:pr-0 print:w-auto print:shrink-0 print:border-0 print:border-l print:border-neutral-200 print:bg-transparent print:py-1 print:pl-7 print:pr-0 dark:border-neutral-800 dark:bg-neutral-800/40 dark:text-neutral-400 lg:dark:border-neutral-700 lg:dark:bg-transparent">
                  <p className="flex min-w-0 items-start gap-3">
                   <svg className={iconCls} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -809,7 +809,7 @@ export default function CV() {
             </Section>
 
             {/* Keahlian Tambahan */}
-            <div className="cv-keep-together"><Section title={t.sections.skillsExtra}>
+            <Section title={t.sections.skillsExtra}>
               <div className="grid grid-cols-1 gap-x-6 sm:gap-x-12 gap-y-6 sm:grid-cols-2">
                 <div className="cv-keep-together space-y-1.5">
                   <span className="block font-mono text-[10px] font-bold uppercase text-neutral-400 dark:text-neutral-500">
@@ -825,8 +825,6 @@ export default function CV() {
                 </div>
               </div>
             </Section>
-
-            </div>
 
             {/* Nilai Inti & Kekuatan Metodologis */}
             <Section title={t.sections.values} border={false}>
