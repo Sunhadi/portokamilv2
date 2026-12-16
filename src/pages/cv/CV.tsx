@@ -687,7 +687,7 @@ export default function CV() {
 
             {/* Ringkasan Profesional */}
             <Section title={t.sections.summary}>
-              <p className="font-sans text-sm font-light leading-relaxed text-neutral-600 md:text-base dark:text-neutral-400">
+              <p className="font-sans text-sm font-light leading-relaxed text-justify text-neutral-600 md:text-base dark:text-neutral-400">
                 {summaryVal}
               </p>
             </Section>
@@ -733,7 +733,7 @@ export default function CV() {
                           <span className="font-normal text-neutral-400 dark:text-neutral-500">({job.period})</span>
                         </div>
                         {job.desc && (
-                           <p className="break-words font-sans text-sm font-light leading-relaxed text-neutral-500 dark:text-neutral-400">
+                           <p className="break-words font-sans text-sm font-light leading-relaxed text-justify text-neutral-500 dark:text-neutral-400">
                             {job.desc}
                           </p>
                         )}
@@ -780,7 +780,7 @@ export default function CV() {
                       {proj.name}
                     </div>
                     <div className="cv-project-detail space-y-1 sm:col-span-8">
-                       <p className="break-words font-sans font-light leading-relaxed text-neutral-600 dark:text-neutral-400">
+                       <p className="break-words font-sans font-light leading-relaxed text-justify text-neutral-600 dark:text-neutral-400">
                         {proj.desc}
                       </p>
                       {proj.impact && (

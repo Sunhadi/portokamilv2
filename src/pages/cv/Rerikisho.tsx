@@ -196,13 +196,13 @@ export default function Rirekisho() {
       {/* Keahlian, hobi */}
       <div className="mt-6 border border-neutral-800">
         <p className="border-b border-neutral-800 bg-neutral-50 px-3 py-1.5 text-xs">特技・趣味・得意科目など</p>
-        <p className="whitespace-pre-line break-words px-3 py-3 text-xs leading-relaxed sm:text-sm">{R.skills}</p>
+        <p className="whitespace-pre-line break-words px-3 py-3 text-xs leading-relaxed text-justify sm:text-sm">{R.skills}</p>
       </div>
 
       {/* Motivasi */}
       <div className="mt-6 border border-neutral-800">
         <p className="border-b border-neutral-800 bg-neutral-50 px-3 py-1.5 text-xs">志望の動機</p>
-        <p className="break-words px-3 py-3 text-xs leading-relaxed sm:text-sm">{R.motivation}</p>
+        <p className="break-words px-3 py-3 text-xs leading-relaxed text-justify sm:text-sm">{R.motivation}</p>
       </div>
 
       {/* Permintaan pribadi (kosong di dokumen asli) */}

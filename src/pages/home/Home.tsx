@@ -304,7 +304,7 @@ export default function Home() {
         <div className="mt-8 grid gap-8 sm:mt-10 sm:gap-10 md:grid-cols-[1.55fr_1fr] md:gap-12">
           <div className="flex flex-col justify-between">
             <p
-              className={`max-w-2xl text-sm text-neutral-600 sm:text-base dark:text-neutral-400 ${
+              className={`max-w-2xl text-justify text-sm text-neutral-600 sm:text-base dark:text-neutral-400 ${
                 lang === 'ja' ? 'leading-[1.95]' : 'leading-relaxed'
               }`}
             >
@@ -458,7 +458,7 @@ export default function Home() {
                   </h3>
 
                   {desc && (
-                    <p className="mt-2.5 text-sm leading-relaxed text-neutral-500 dark:text-neutral-400">{desc}</p>
+                    <p className="mt-2.5 text-sm leading-relaxed text-justify text-neutral-500 dark:text-neutral-400">{desc}</p>
                   )}
 
                   {techs.length > 0 && (
@@ -559,7 +559,7 @@ export default function Home() {
                       {loc && <span> · {loc}</span>}
                     </p>
                     {e.description && (
-                      <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400">
+                      <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-justify text-neutral-500 dark:text-neutral-400">
                         {pickText(lang, e, 'description')}
                       </p>
                     )}
