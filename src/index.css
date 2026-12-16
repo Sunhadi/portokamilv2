@@ -77,11 +77,20 @@ svg {
 
 @media print {
   @page {
-    margin: 14mm;
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #171717 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   body {
-    background: #ffffff !important;
+    padding: 12mm 14mm !important;
   }
 
   .no-print {

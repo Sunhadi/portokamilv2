@@ -371,8 +371,8 @@ function Section({
   children: ReactNode
 }) {
   return (
-    <section className={`${space} py-6 sm:py-8 ${border ? 'border-b border-neutral-100 dark:border-neutral-800' : ''}`}>
-        <h3 className="break-words font-display text-sm font-bold uppercase tracking-wider text-neutral-900 dark:text-neutral-100">
+    <section className={`${space} py-6 sm:py-8 print:py-4 ${border ? 'border-b border-neutral-100 dark:border-neutral-800' : ''}`}>
+        <h3 className="break-after-avoid break-words font-display text-sm font-bold uppercase tracking-wider text-neutral-900 dark:text-neutral-100">
         {title}
       </h3>
       {children}
@@ -609,7 +609,7 @@ export default function CV() {
           ) : (
            <div className="min-w-0 rounded-lg border border-neutral-200 bg-white p-4 shadow-xs sm:p-8 md:p-10 lg:p-16 print:border-none print:p-0 print:shadow-none dark:border-neutral-800 dark:bg-neutral-900">
             {/* Kop */}
-            <div className="flex flex-col items-start justify-between gap-5 border-b-2 border-neutral-900 pb-6 sm:gap-6 sm:pb-8 lg:flex-row lg:items-center lg:gap-10 dark:border-neutral-100">
+            <div className="flex flex-col items-start justify-between gap-5 border-b-2 border-neutral-900 pb-6 sm:gap-6 sm:pb-8 lg:flex-row lg:items-center lg:gap-10 print:flex-row print:items-center print:gap-8 print:pb-5 dark:border-neutral-100">
               <div className="min-w-0 space-y-2">
                 <h2 className="break-words font-display text-2xl font-bold uppercase tracking-tight text-neutral-950 sm:text-3xl md:text-4xl dark:text-white">
                   {nameVal}
@@ -809,7 +809,7 @@ export default function CV() {
             </Section>
 
             {/* Keahlian Tambahan */}
-            <Section title={t.sections.skillsExtra}>
+            <div className="cv-keep-together"><Section title={t.sections.skillsExtra}>
               <div className="grid grid-cols-1 gap-x-6 sm:gap-x-12 gap-y-6 sm:grid-cols-2">
                 <div className="cv-keep-together space-y-1.5">
                   <span className="block font-mono text-[10px] font-bold uppercase text-neutral-400 dark:text-neutral-500">
@@ -825,6 +825,8 @@ export default function CV() {
                 </div>
               </div>
             </Section>
+
+            </div>
 
             {/* Nilai Inti & Kekuatan Metodologis */}
             <Section title={t.sections.values} border={false}>
