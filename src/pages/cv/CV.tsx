@@ -762,7 +762,6 @@ export default function CV() {
                     <div className="border-l border-neutral-200 pl-4 dark:border-neutral-700">
                        <div className="flex min-w-0 flex-wrap items-baseline justify-between gap-x-3 gap-y-1 font-mono text-xs font-bold text-neutral-700 dark:text-neutral-300">
                          <span className="min-w-0 break-words">{edu.title}</span>
-                        <span className="font-normal text-neutral-400 dark:text-neutral-500">({edu.period})</span>
                       </div>
                     </div>
                   </div>
